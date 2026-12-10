@@ -1,0 +1,17 @@
+214 quetta islamabad pia 12 0 1 30 1.5 100000 delayed 45
+210 karachi multan airsial 12 13 13 43 1.5 4000 delayed 35
+205 multan karachi pia 7 45 9 30 1.75 16000 delayed 35
+218 sialkot karachi sereneair 9 0 11 0 2 7000 delayed 30
+203 islamabad lahore sereneair 10 15 11 15 1 34566 delayed 20
+212 fsd islamabad airblue 13 0 14 15 1.25 12000 delayed 4
+206 karachi lahore airsial 9 0 10 45 1.75 190000 delayed 10
+216 peshawar islamabad airblue 11 0 12 30 1.5 13000 delayed 15
+208 multan islamabad sereneair 12 0 14 15 1.5 10000 delayed 20
+201 lahore karachi pia 9 30 11 15 1.75 180000 scheduled 0
+211 lahore fsd pia 10 30 11 45 1.25 7654 scheduled 0
+202 karachi islamabad airblue 8 0 10 0 2 22000 scheduled 0
+213 lahore quetta sereneair 9 0 10 30 1.5 140000 scheduled 0
+207 lahore multan airblue 10 0 11 15 1.25 12000 scheduled 0
+215 lahore peshawar airblue 11 0 11 45 0.75 11000 delayed 0
+209 lahore islamabad pia 14 0 15 30 1.5 35000 scheduled 0
+217 lahore sialkot pia 7 0 8 0 1 7000 delayed 0
